@@ -1,3 +1,6 @@
 a.out
 int_array.txt
 random_data.txt
+app
+.gitignore
+binary_random_data.bin
